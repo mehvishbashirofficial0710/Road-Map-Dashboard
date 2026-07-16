@@ -1,0 +1,74 @@
+[
+  {
+    "id":1,
+    "section":"System Design",
+    "title":"System Design PDF",
+    "type":"PDF",
+    "url":"",
+    "topics":["system-design"],
+    "description":"Placeholder for your system design PDF resource."
+  },
+  {
+    "id":2,
+    "section":"System Design",
+    "title":"System Design Resource",
+    "type":"URL",
+    "url":"https://github.com/prasadgujar/low-level-design-primer/blob/master/solutions.md",
+    "topics":["system-design","resources"],
+    "description":"System design resource URL."
+  },
+  {
+    "id":3,
+    "section":"DSA",
+    "title":"DSA Practice Set",
+    "type":"PDF",
+    "url":"",
+    "topics":["dsa","algorithms"],
+    "description":"Placeholder for DSA PDF resources."
+  },
+  {
+    "id":4,
+    "section":"CS Fundamentals",
+    "title":"CS Fundamentals",
+    "type":"Notes",
+    "url":"",
+    "topics":["cs-fundamentals","core-concepts"],
+    "description":"Placeholder for core CS fundamentals notes."
+  },
+  {
+    "id":5,
+    "section":"Public Profiles",
+    "title":"GitHub",
+    "type":"Profile",
+    "url":"",
+    "topics":["public-profile"],
+    "description":"Add your GitHub profile link."
+  },
+  {
+    "id":6,
+    "section":"Public Profiles",
+    "title":"LinkedIn",
+    "type":"Profile",
+    "url":"",
+    "topics":["public-profile"],
+    "description":"Add your LinkedIn profile link."
+  },
+  {
+    "id":7,
+    "section":"Public Profiles",
+    "title":"LeetCode",
+    "type":"Profile",
+    "url":"",
+    "topics":["public-profile"],
+    "description":"Add your LeetCode profile link."
+  },
+  {
+    "id":8,
+    "section":"Public Profiles",
+    "title":"GFG",
+    "type":"Profile",
+    "url":"",
+    "topics":["public-profile"],
+    "description":"Add your GFG profile linkh."
+  }
+]
